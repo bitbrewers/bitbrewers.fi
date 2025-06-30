@@ -1,47 +1,179 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<meta name="google-site-verification" content="ftf3NcL142R5LBj1HIzWzldyyl-y9pQk82qFyaqPh58" />
-	<meta name="google-site-verification" content="RLxo9ARrKiTjp0wmHCYM3H3RVkV-Hjle24GQEf2ugGo" />
-	<meta name="google-site-verification" content="3frhMCzJ4C6oiyDwaAGYUqR617GQeMR_sL2zTuCB4QY" />
-	<meta name="google-site-verification" content="rJVzpGYvsXCEDxC2NF8_ul6cDWaDWcU3nvsInhHm1ak" />
-	<title>Bit Brewers</title>
-	<link href='http://fonts.googleapis.com/css?family=Roboto:400,500,700' rel='stylesheet' type='text/css'>
-	<style>
-		html {
-		    height: 100%;
-		    width: 100%;
-		    overflow: hidden;
-    		background-color: #EFEFEF;
-		}
-		body {
-		    height: 100%;
-		    width: 80%;
-		    overflow: hidden;
-		    margin-left: 10%;
-		}
-		div#image {
-		    height: 100%;
-		    width: 100%;
-		    background-image: url(Logo_WEB_RGB_black.png);
-		    background-size: contain;
-		    background-repeat: no-repeat;
-		    background-position: center center;
-		    margin: 0;
-		}
-	</style>
-	<script>
-	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-	  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-	  ga('create', 'UA-58256396-3', 'auto');
-	  ga('send', 'pageview');
-	</script>
-</head>
-<!-- Thanks to illuminati@ircNet for constructive feedback -->
-<body>
-	<div id="image"></div>
-</body>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Specialists in software development and consultancy for all your digital needs"
+    />
+    <meta
+      name="keywords"
+      content="software development, TypeScript, Go, DevOps, consultancy, web development"
+    />
+    <meta property="og:title" content="Bit Brewers" />
+    <meta
+      property="og:description"
+      content="Specialists in software development and consultancy for all your digital needs"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bitbrewers.fi" />
+
+    <title>Bit Brewers</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <link rel="preload" as="image" href="./assets/logo.svg" />
+    <link rel="preload" as="image" href="./assets/waves.svg" />
+    <link rel="preload" as="image" href="./assets/mikko.jpeg" />
+    <link rel="preload" as="image" href="./assets/henri.jpeg" />
+  </head>
+  <body>
+    <header>
+      <img src="./assets/logo.svg" alt="Bit Brewers" />
+    </header>
+    <main>
+      <section class="container-fluid container-hero">
+        <div class="container hero">
+          <h1>Brewers of digital magic</h1>
+          <p>
+            Specialists in software development and consultancy for all your
+            digital needs
+          </p>
+        </div>
+        <div class="waves"></div>
+      </section>
+
+      <section class="container container-narrow">
+        <h2>Brewed from experience</h2>
+        <p>
+          We are seasoned software engineers, combining experience and craft to
+          deliver high-quality solutions. Just like master brewers, we blend the
+          right ingredients — clear communication, thoughtful design, and robust
+          implementation — all grounded in professionalism and pride in our
+          work. Whether you’re starting from scratch or refining an existing
+          product, we’re here to help you brew something exceptional.
+        </p>
+      </section>
+
+      <section class="container">
+        <h2>Meet the Brewers</h2>
+        <p>Developers for your digital success</p>
+
+        <div class="team">
+          <div class="profile">
+            <div class="profile-image">
+              <img src="./assets/mikko.jpeg" alt="Mikko Korhonen" />
+            </div>
+            <hgroup>
+              <h3 class="name">Mikko Korhonen</h3>
+              <p class="title">Software Engineer</p>
+            </hgroup>
+            <p>
+              Mikko is a full-stack software engineer focused on modern
+              TypeScript-based web development. He builds scalable, maintainable
+              solutions for companies of all sizes, with a strong eye for
+              quality and clean architecture.
+            </p>
+
+            <div class="icons">
+              <div class="icon">
+                <a
+                  href="https://github.com/kmikko"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="./assets/github.svg" alt="Mikko on GitHub" />
+                </a>
+              </div>
+              <div class="icon">
+                <a
+                  href="https://www.linkedin.com/in/mikkokorhonen"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="./assets/linkedin.svg" alt="Mikko on LinkedIn" />
+                </a>
+              </div>
+              <div class="icon">
+                <a href="mailto:mikko@bitbrewers.fi">
+                  <img src="./assets/email.svg" alt="Email Mikko" />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile">
+            <div class="profile-image">
+              <img src="./assets/henri.jpeg" alt="Henri Koski" />
+            </div>
+            <hgroup>
+              <h3 class="name">Henri Koski</h3>
+              <p class="title">Software Engineer</p>
+            </hgroup>
+            <p>
+              Henri is an experienced software engineer focused on Go, DevOps,
+              and scalable architecture. He builds robust development platforms
+              with expertise in monorepos, CI tooling, and cloud-native systems.
+            </p>
+            <div class="icons">
+              <div class="icon">
+                <a
+                  href="https://github.com/heppu"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="./assets/github.svg" alt="Henri on GitHub" />
+                </a>
+              </div>
+              <div class="icon">
+                <a
+                  href="https://www.linkedin.com/in/henrikoski"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="./assets/linkedin.svg" alt="Henri on LinkedIn" />
+                </a>
+              </div>
+              <div class="icon">
+                <a href="mailto:henri@bitbrewers.fi">
+                  <img src="./assets/email.svg" alt="Email Henri" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container">
+        <h2>Let's brew something amazing</h2>
+        <p>
+          Have a project in mind or just want to say hello? We'd love to hear
+          from you!
+        </p>
+        <a
+          href="mailto:hello@bitbrewers.fi"
+          role="button"
+          class="contrast outline"
+          >Get in touch</a
+        >
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <img src="./assets/logo.svg" alt="Bit Brewers" />
+    </footer>
+  </body>
 </html>
