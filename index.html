@@ -22,21 +22,320 @@
 
     <title>Bit Brewers</title>
 
+    <link rel="stylesheet" href="./assets/pico.min.css" />
+
     <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+      rel="preload"
+      href="./assets/fonts/Inter-Light.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="./assets/fonts/Inter-SemiBold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
-    <link rel="stylesheet" href="./assets/styles.css" />
+    <link
+      rel="preload"
+      href="./assets/fonts/InterTight-Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
     <link rel="preload" as="image" href="./assets/logo.svg" />
-    <link rel="preload" as="image" href="./assets/waves.svg" />
-    <link rel="preload" as="image" href="./assets/mikko.jpeg" />
-    <link rel="preload" as="image" href="./assets/henri.jpeg" />
+
+    <style>
+      @font-face {
+        font-family: "Inter";
+        src: url("./assets/fonts/Inter-Light.woff2") format("woff2");
+        font-weight: 300;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Inter";
+        src: url("./assets/fonts/Inter-SemiBold.woff2") format("woff2");
+        font-weight: 600;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Inter Tight";
+        src: url("./assets/fonts/InterTight-Regular.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        --pico-font-family-sans-serif: "Inter", sans-serif;
+        --pico-background-color: #001220;
+        --pico-secondary-background: #082734;
+        --pico-color: #faf9fb;
+        --pico-font-size: 16px;
+        --pico-font-weight: 300;
+        --pico-typography-spacing-vertical: 1.25rem;
+        --logo-height: 2rem;
+        --pico-primary-hover: #b2b2b3;
+
+        :where(a:not([role="button"])),
+        [role="link"] {
+          --pico-color: #faf9fb;
+        }
+
+        :is(
+            button,
+            [type="submit"],
+            [type="button"],
+            [role="button"]
+          ).outline:is(
+            [aria-current]:not([aria-current="false"]),
+            :hover,
+            :active,
+            :focus
+          ),
+        [type="reset"].outline:is(
+            [aria-current]:not([aria-current="false"]),
+            :hover,
+            :active,
+            :focus
+          ) {
+          --pico-background-color: #faf9fb;
+          --pico-color: #082734;
+        }
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Inter Tight", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+        --pico-font-weight: 400;
+        --pico-color: #faf9fb;
+      }
+
+      h1 {
+        --pico-font-size: 2.5rem;
+        line-height: 120%;
+      }
+
+      h2 {
+        --pico-font-size: 2.25rem;
+        line-height: 120%;
+      }
+
+      h3 {
+        --pico-font-size: 2rem;
+        line-height: 120%;
+      }
+
+      h4 {
+        --pico-font-size: 1.5rem;
+        line-height: 130%;
+      }
+
+      h5 {
+        --pico-font-size: 1.25rem;
+        line-height: 140%;
+      }
+
+      h6 {
+        --pico-font-size: 1.125rem;
+        line-height: 140%;
+      }
+
+      p {
+        font-size: 1rem;
+        line-height: 150%;
+      }
+
+      @media (min-width: 768px) {
+        h1 {
+          --pico-font-size: 3.5rem;
+        }
+
+        h2 {
+          --pico-font-size: 3rem;
+        }
+
+        h3 {
+          --pico-font-size: 2.5rem;
+        }
+
+        h4 {
+          --pico-font-size: 2rem;
+        }
+
+        h5 {
+          --pico-font-size: 1.5rem;
+        }
+
+        h6 {
+          --pico-font-size: 1.25rem;
+        }
+
+        p {
+          font-size: 1.125rem;
+          line-height: 150%;
+        }
+      }
+
+      header {
+        background: var(--pico-secondary-background);
+        display: flex;
+        justify-content: center;
+      }
+
+      header img,
+      footer img {
+        height: var(--logo-height);
+      }
+
+      body > main {
+        padding-block: 0px;
+      }
+
+      body > footer {
+        display: flex;
+        justify-content: center;
+
+        padding: 40px;
+      }
+
+      section {
+        margin-bottom: 0rem;
+      }
+
+      section > div {
+        padding-top: 48px;
+        padding-bottom: 48px;
+
+        @media (min-width: 768px) {
+          padding-top: 80px;
+          padding-bottom: 80px;
+        }
+      }
+
+      hr {
+        margin-top: 0;
+        margin-bottom: 0;
+
+        margin-left: 20px;
+        margin-right: 20px;
+
+        @media (min-width: 768px) {
+          margin-left: 64px;
+          margin-right: 64px;
+        }
+      }
+
+      footer {
+        font-size: 0.875rem;
+      }
+
+      .container {
+        text-align: center;
+
+        padding: 64px 20px 64px 20px;
+
+        @media (min-width: 768px) {
+          padding: 112px 64px 112px 64px;
+        }
+      }
+
+      .container-hero {
+        background: var(--pico-secondary-background);
+        position: relative;
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      .hero {
+        min-height: calc(
+          100vh - var(--logo-height) - (2 * var(--pico-block-spacing-vertical))
+        );
+        position: relative;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        z-index: 1;
+        text-align: left;
+      }
+
+      .container-narrow {
+        max-width: 896px;
+      }
+
+      .waves {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        min-height: 40vh;
+        width: 100%;
+        background-image: url("./assets/waves.svg");
+        background-repeat: no-repeat;
+        background-position: bottom left;
+        background-size: cover;
+        /* Fix background overflow on iOS */
+        transform: translateY(1px);
+      }
+
+      .team {
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+
+        @media (min-width: 768px) {
+          flex-direction: row;
+          gap: 64px;
+        }
+      }
+
+      .profile-image {
+        margin-bottom: var(--pico-typography-spacing-vertical);
+      }
+
+      .profile-image img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        aspect-ratio: 1;
+      }
+
+      .profile .name {
+        font-family: "Inter";
+        font-size: 1.125rem;
+        font-weight: 600;
+        line-height: 150%;
+      }
+
+      .profile .icons {
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .icons .icon img {
+        width: 1.5rem;
+        height: 1.5rem;
+      }
+    </style>
   </head>
   <body>
     <header>
